@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sarasas Witaed School Cover Dance</title>
+<meta name="claude:search" content="A rhythm and dance game in the style of Audition. Type the arrow sequence, then hit the beat for a Perfect. Play solo against an AI or two players on a split screen, in Thai or English.">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="top"><button id="lang"></button><button id="full">⛶</button><button id="quit" hidden>✕</button></div>
+
+<div id="share" hidden><div><div id="num"></div><p id="stat"></p><textarea id="msg" readonly rows="3"></textarea><button id="copy" data-k="copy"></button><button id="send" data-k="send"></button><button id="go" class="inv" data-k="go"></button><button id="close" data-k="close"></button></div></div>
+<canvas id="bg"></canvas>
+<main id="page" hidden><h2 id="ptitle"></h2><div id="body"></div><button class="big" id="pback" data-k="home"></button></main>
+<main id="music" hidden><h2 data-k="music"></h2><div id="songs"></div><button class="big" id="back" data-k="home"></button></main>
+<main id="menu">
+ <h1>Sarasas Witaed School Cover Dance</h1>
+ <div id="join"><input id="code" inputmode="numeric" maxlength="6" data-ph="room"><button id="joinb" data-k="join"></button></div>
+ <p id="note"></p>
+ <div class="pick"><span data-k="c1"></span><button></button><button></button></div>
+ <div class="pick"><span data-k="c2"></span><button></button><button></button></div>
+ <button class="big" id="pick"></button>
+ <div><button id="shopb" data-k="shop"></button> <button id="rankb" data-k="rank"></button></div>
+ <div id="stages"></div>
+ <p data-k="how"></p>
+ <label><span data-k="level"></span> <select id="lv"><option value="0" data-k="easy"></option><option value="1" data-k="normal" selected></option><option value="2" data-k="hard"></option><option value="3" data-k="expert"></option></select></label>
+ <button class="big" id="solo" data-k="solo"></button>
+ <button class="big" id="duo" data-k="duo"></button>
+ <p data-k="keys"></p>
+ <button class="big inv" data-k="invite"></button>
+ <small data-k="credit"></small>
+</main>
+
+<div id="game" hidden></div>
+
+<main id="end" hidden>
+ <h1 id="winner"></h1>
+ <p id="gain"></p>
+ <div id="cheer"></div>
+ <table id="res"></table>
+ <button class="big inv" data-k="invite"></button>
+ <button class="big" id="again" data-k="again"></button>
+ <button class="big" id="change" data-k="change"></button>
+ <button class="big" id="home" data-k="home"></button>
+ <small data-k="credit"></small>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.4/peerjs.min.js"></script>
+<script src="data/stages.js"></script>
+<script src="data/songs.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
