@@ -45,3 +45,10 @@ table{border-collapse:collapse;font-size:18px}td,th{padding:5px 14px}
 .pad .beat{background:radial-gradient(circle at 35% 30%,#fff7b0,#ffd000 55%,#ff8a00);color:#2a0d52;border:6px solid #fff;font-size:26px;text-shadow:none;box-shadow:0 0 0 5px #5b1fa8,0 0 26px 8px #ffd84a}
 .pad .beat.now{transform:scale(1.1);box-shadow:0 0 0 7px #ff2e93,0 0 40px 14px #fff}
 .pick canvas{max-width:calc((100vw - 150px)/4);object-fit:contain}
+#names{display:flex;gap:6px;justify-content:center;width:min(420px,100%);flex:none}#names input{font:inherit;min-width:0;flex:1;padding:8px;border-radius:12px;border:2px solid #6a52c9;text-align:center}
+#game{padding-top:44px}
+@media (orientation:portrait){
+.half.me{order:2;flex:1.5}
+#game.duo{flex-direction:row}#game.duo .half{order:0;flex:1}
+#game.duo .pad{--s:clamp(40px,12vw,64px);flex-direction:column;gap:6px;padding:4px}
+#game.duo .beat{width:calc(var(--s)*2);height:calc(var(--s)*2)}}
