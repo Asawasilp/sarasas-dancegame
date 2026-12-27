@@ -1,11 +1,12 @@
 // เพิ่มเพลงใหม่: คัดลอกหนึ่งบรรทัดแล้วแก้ค่า ไม่ต้องแก้ js/game.js
 // level 0-3 = Easy..Expert, moves = ท่าเต้น (เฟรม 0-13) ที่เปลี่ยนทุกบีต
-// ใช้ไฟล์เพลงของตัวเอง: เพิ่ม file:'assets/music/ชื่อไฟล์.mp3', offset:0 (วินาที) และใส่ bpm ให้ตรงกับเพลง
+// ใช้ไฟล์เพลงของตัวเอง: เพิ่ม file:'assets/music/ชื่อไฟล์.mp3', offset:0 (ไฟล์ควรเริ่มที่จังหวะแรกของห้องเพลง, offset = วินาทีที่หน่วงก่อนเล่น) และใส่ bpm ให้ตรงกับเพลง
+// source = เว็บต้นทาง (แสดงเป็นเครดิต), trackId = เลขท้ายชื่อไฟล์ต้นฉบับ
 const SONGS=[
-{"en": "Candy Steps", "th": "ก้าวลูกกวาด", "bpm": 84, "turns": 20, "level": 0, "chords": [131, 98, 110, 87], "melody": [4, 5, 6, 5, 8, 6, 5, 4], "wave": "square", "color1": "#ff8fd0", "color2": "#7a6bd8", "icon": "🍭", "moves": [4, 6, 8, 9], "artist": "SWPR Synth"},
-{"en": "Sakura Skip", "th": "กระโดดใต้ซากุระ", "bpm": 92, "turns": 22, "level": 0, "chords": [147, 110, 131, 98], "melody": [6, 8, 9, 8, 6, 5, 6, 4], "wave": "triangle", "color1": "#f3b6cd", "color2": "#b8577f", "icon": "🌸", "moves": [10, 7, 12, 13], "artist": "SWPR Synth"},
-{"en": "Neon Heartbeat", "th": "หัวใจนีออน", "bpm": 100, "turns": 24, "level": 1, "chords": [110, 87, 131, 98], "melody": [4, 4, 8, 4, 6, 4, 5, 6], "wave": "square", "color1": "#3d0a55", "color2": "#00b8d4", "icon": "💖", "moves": [5, 8, 3, 11], "artist": "SWPR Synth"},
-{"en": "Lantern Night", "th": "คืนโคมล้านนา", "bpm": 108, "turns": 26, "level": 1, "chords": [98, 110, 147, 131], "melody": [8, 6, 5, 6, 4, 5, 6, 8], "wave": "triangle", "color1": "#1c0f33", "color2": "#d97a2d", "icon": "🏮", "moves": [9, 12, 6, 10], "artist": "SWPR Synth"},
-{"en": "Galaxy Rush", "th": "ซิ่งกาแล็กซี", "bpm": 116, "turns": 28, "level": 2, "chords": [82, 98, 123, 110], "melody": [4, 6, 8, 12, 8, 6, 4, 6], "wave": "sawtooth", "color1": "#050522", "color2": "#7b4dff", "icon": "🪐", "moves": [3, 5, 11, 7], "artist": "SWPR Synth"},
-{"en": "Crystal Storm", "th": "พายุคริสตัล", "bpm": 126, "turns": 32, "level": 3, "chords": [123, 82, 98, 92], "melody": [12, 8, 6, 8, 9, 6, 5, 8], "wave": "square", "color1": "#2b4a8f", "color2": "#bfe6ff", "icon": "💎", "moves": [3, 8, 13, 5], "artist": "SWPR Synth"}
+{"en": "Commercial Pop", "th": "Commercial Pop", "artist": "The_Mountain", "bpm": 94, "turns": 34, "level": 0, "color1": "#ff9a3d", "color2": "#d9438f", "icon": "🎤", "moves": [4, 6, 8, 9], "file": "assets/music/commercial-pop.mp3", "offset": 0, "source": "Pixabay", "trackId": 246790},
+{"en": "Neon Hearts", "th": "Neon Hearts", "artist": "OpenMindAudio", "bpm": 110, "turns": 40, "level": 0, "color1": "#3d0a55", "color2": "#00b8d4", "icon": "💖", "moves": [5, 8, 3, 11], "file": "assets/music/neon-hearts.mp3", "offset": 0, "source": "Pixabay", "trackId": 503832},
+{"en": "Children's Dance", "th": "Children's Dance", "artist": "AlexWriter", "bpm": 134, "turns": 49, "level": 1, "color1": "#ffb020", "color2": "#3fbf7f", "icon": "🎈", "moves": [4, 9, 13, 3], "file": "assets/music/childrens-dance.mp3", "offset": 0, "source": "Pixabay", "trackId": 433473},
+{"en": "Echoes of You", "th": "Echoes of You", "artist": "Starlight_Music", "bpm": 136, "turns": 50, "level": 1, "color1": "#1b2a6b", "color2": "#8a5cf0", "icon": "🌟", "moves": [10, 7, 12, 13], "file": "assets/music/echoes-of-you.mp3", "offset": 0, "source": "Pixabay", "trackId": 374876},
+{"en": "Prismatic Love", "th": "Prismatic Love", "artist": "Ravewerkz", "bpm": 138, "turns": 50, "level": 2, "color1": "#ff4fa3", "color2": "#23c4e8", "icon": "🌈", "moves": [3, 5, 11, 8], "file": "assets/music/prismatic-love.mp3", "offset": 0, "source": "Pixabay", "trackId": 470195},
+{"en": "English EDM", "th": "English EDM", "artist": "SigmaMusicArt", "bpm": 128, "turns": 47, "level": 2, "color1": "#12001f", "color2": "#ff3d81", "icon": "\ud83c\udfa7", "moves": [3, 7, 11, 5], "file": "assets/music/english-edm.mp3", "offset": 0, "source": "Pixabay", "trackId": 296526}
 ];
